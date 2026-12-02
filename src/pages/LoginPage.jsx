@@ -83,15 +83,7 @@ export function LoginPage({ onSuccessRedirect }) {
       setIsSubmitting(false);
     }
   };
-
-  const handleQuickFill = (testEmail, testPassword) => {
-    setTab('login');
-    setEmail(testEmail);
-    setPassword(testPassword);
-    setError(null);
-  };
-
-  if (isAuthenticated) {
+if (isAuthenticated) {
     return (
       <div style={{ maxWidth: '500px', margin: '3rem auto' }}>
         <div className="card" style={{ textAlign: 'center', padding: '2.5rem 1.5rem' }}>
@@ -176,32 +168,6 @@ export function LoginPage({ onSuccessRedirect }) {
             Registrarse
           </button>
         </div>
-
-        {/* Acceso Rápido con Seeder Backend */}
-        <div style={{ background: '#f8fafc', padding: '0.75rem', borderRadius: '6px', border: '1px solid var(--border)', marginBottom: '1.25rem' }}>
-          <span style={{ fontSize: '0.75rem', fontWeight: 600, color: 'var(--text-muted)', display: 'block', marginBottom: '0.4rem' }}>
-            Cuentas Pre-cargadas en Spring Boot:
-          </span>
-          <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap' }}>
-            <button
-              type="button"
-              className="badge"
-              style={{ background: '#eff6ff', color: 'var(--primary)', border: '1px solid #bfdbfe', cursor: 'pointer' }}
-              onClick={() => handleQuickFill('admin@ecommerce.com', 'admin123')}
-            >
-              👑 Admin (admin@ecommerce.com / admin123)
-            </button>
-            <button
-              type="button"
-              className="badge"
-              style={{ background: '#f0fdf4', color: 'var(--success)', border: '1px solid #bbf7d0', cursor: 'pointer' }}
-              onClick={() => handleQuickFill('comprador@ecommerce.com', 'user123')}
-            >
-              🛍️ Comprador (comprador@ecommerce.com / user123)
-            </button>
-          </div>
-        </div>
-
         {error && (
           <div style={{ marginBottom: '1rem' }}>
             <Alert type="danger" message={error} onClose={() => setError(null)} />

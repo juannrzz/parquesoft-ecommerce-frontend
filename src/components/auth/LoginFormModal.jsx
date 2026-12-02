@@ -92,15 +92,7 @@ export function LoginFormModal() {
       setIsSubmitting(false);
     }
   };
-
-  const handleQuickFill = (testEmail, testPassword) => {
-    setTab('login');
-    setEmail(testEmail);
-    setPassword(testPassword);
-    setError(null);
-  };
-
-  return (
+return (
     <Modal
       isOpen={isLoginModalOpen}
       title={tab === 'login' ? 'Identifícate en la Tienda' : 'Crear Cuenta de Cliente'}
@@ -151,32 +143,6 @@ export function LoginFormModal() {
           Crear Cuenta
         </button>
       </div>
-
-      {/* Acceso Rápido con Usuarios Seeder de Spring Boot */}
-      <div style={{ background: '#f8fafc', padding: '0.75rem', borderRadius: '6px', border: '1px solid var(--border)', marginBottom: '1.25rem' }}>
-        <span style={{ fontSize: '0.75rem', fontWeight: 600, color: 'var(--text-muted)', display: 'block', marginBottom: '0.4rem' }}>
-          Cuentas Rápidas de Prueba:
-        </span>
-        <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap' }}>
-          <button
-            type="button"
-            className="badge"
-            style={{ background: '#f0fdf4', color: 'var(--success)', border: '1px solid #bbf7d0', cursor: 'pointer' }}
-            onClick={() => handleQuickFill('comprador@ecommerce.com', 'user123')}
-          >
-            🛍️ Comprador (comprador@ecommerce.com / user123)
-          </button>
-          <button
-            type="button"
-            className="badge"
-            style={{ background: '#eff6ff', color: 'var(--primary)', border: '1px solid #bfdbfe', cursor: 'pointer' }}
-            onClick={() => handleQuickFill('admin@ecommerce.com', 'admin123')}
-          >
-            👑 Admin (admin@ecommerce.com / admin123)
-          </button>
-        </div>
-      </div>
-
       {error && (
         <div style={{ marginBottom: '1rem' }}>
           <Alert type="danger" message={error} onClose={() => setError(null)} />
