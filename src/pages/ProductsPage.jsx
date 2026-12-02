@@ -106,7 +106,7 @@ export function ProductsPage() {
         <div style={{ marginBottom: '1.25rem' }}>
           <Alert
             type="info"
-            message="Modo de sólo lectura activo. Para crear, actualizar o desactivar productos se requiere sesión con rol ROLE_ADMIN (admin@ecommerce.com / admin123)."
+            message="Modo de sólo lectura activo. Para crear, actualizar o desactivar productos se requiere sesión con rol ROLE_ADMIN (usuario@ejemplo.com / )."
           />
         </div>
       )}

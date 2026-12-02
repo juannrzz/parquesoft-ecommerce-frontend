@@ -157,7 +157,7 @@ return (
             type="email"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
-            placeholder="comprador@ecommerce.com"
+            placeholder="comprador@ejemplo.com"
             required
           />
 

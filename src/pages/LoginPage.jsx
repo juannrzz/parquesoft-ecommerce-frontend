@@ -182,7 +182,7 @@ if (isAuthenticated) {
               type="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="admin@ecommerce.com"
+              placeholder="usuario@ejemplo.com"
               required
             />
 
